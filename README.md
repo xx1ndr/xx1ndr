@@ -22,7 +22,7 @@ I'm Indra Yudhistira, a junior developer based in Magetan, East Java. I study **
 
 Most of my projects sit between a browser and a board: I write the interface in HTML, CSS and JavaScript, then write the firmware in C++ for IoT devices. So far that includes a browser-controlled LED dashboard, an RFID reader with OLED feedback, and a local WiFi chat room that works without internet access.
 
-Outside of web and IoT, I also tinker with Android modding (UBL, root, custom ROMs).
+I'm also learning Rust, Go, and Laravel. Outside of web and IoT, I tinker with Android modding (UBL, root, custom ROMs).
 
 ## At a Glance
 
@@ -32,6 +32,7 @@ Outside of web and IoT, I also tinker with Android modding (UBL, root, custom RO
 | **Location** | Magetan, East Java, Indonesia |
 | **Main focus** | Web dashboards connected to ESP32 devices |
 | **Languages** | HTML, CSS, JavaScript, Python, C++ |
+| **Learning** | Rust, Go, Laravel |
 | **Hardware** | ESP32, Arduino, RFID, OLED |
 | **Also into** | Android modding: UBL, root, custom ROMs |
 | **Open to** | Collaboration, freelance work |
@@ -42,6 +43,7 @@ Outside of web and IoT, I also tinker with Android modding (UBL, root, custom RO
 | :--- | :--- |
 | **Web** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | **IoT & Embedded** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white) |
+| **Learning** | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
 ## Projects
@@ -58,6 +60,7 @@ Outside of web and IoT, I also tinker with Android modding (UBL, root, custom RO
 
 - [x] Built web dashboards that control ESP32 boards
 - [x] Shipped ESP32 projects: LED control, offline chat, RFID + OLED
+- [ ] Learning Rust, Go, and Laravel
 - [ ] Getting better at C++ for embedded work
 - [ ] Connecting device data to a cloud dashboard
 - [ ] Writing README files for the ESP32 repos
