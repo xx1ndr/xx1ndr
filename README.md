@@ -10,6 +10,10 @@ Software Engineering (RPL) student at SMKN Takeran · Magetan, East Java
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Web+interfaces+with+HTML%2C+CSS%2C+JavaScript;Firmware+in+C%2B%2B+for+IoT+devices;Browser+dashboards+for+real+hardware;Local+WiFi+projects%2C+no+internet+required" alt="Web interfaces, IoT firmware, hardware dashboards" />
 </a>
 
+![Web](https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS-1572B6?style=flat-square&logo=html5&logoColor=white)
+![IoT](https://img.shields.io/badge/IoT-ESP32%20%7C%20C%2B%2B-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Android](https://img.shields.io/badge/Android-Modding-3DDC84?style=flat-square&logo=android&logoColor=white)
+
 [About](#about) · [Tech Stack](#tech-stack) · [Projects](#projects) · [Currently](#currently) · [Activity](#activity) · [Contact](#contact)
 
 </div>
@@ -23,6 +27,25 @@ I'm Indra Yudhistira, a junior developer based in Magetan, East Java. I study **
 Most of my projects sit between a browser and a board: I write the interface in HTML, CSS and JavaScript, then write the firmware in C++ for IoT devices. So far that includes a browser-controlled LED dashboard, an RFID reader with OLED feedback, and a local WiFi chat room that works without internet access.
 
 I'm also learning Rust, Go, and Laravel. Outside of web and IoT, I tinker with Android modding (UBL, root, custom ROMs).
+
+<table>
+  <tr>
+    <td><b>Education</b></td>
+    <td>Software Engineering (RPL), SMKN Takeran</td>
+  </tr>
+  <tr>
+    <td><b>Location</b></td>
+    <td>Magetan, East Java, Indonesia</td>
+  </tr>
+  <tr>
+    <td><b>Focus</b></td>
+    <td>Web dashboards connected to IoT devices</td>
+  </tr>
+  <tr>
+    <td><b>Open to</b></td>
+    <td>Collaboration, freelance work</td>
+  </tr>
+</table>
 
 ## Tech Stack
 
