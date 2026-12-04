@@ -14,7 +14,7 @@ Software Engineering (RPL) student at SMKN Takeran · Magetan, East Java
 ![IoT](https://img.shields.io/badge/IoT-ESP32%20%7C%20C%2B%2B-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-Modding-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-[About](#about) · [Tech Stack](#tech-stack) · [Projects](#projects) · [Currently](#currently) · [Activity](#activity) · [Contact](#contact)
+[About](#about) · [Skills](#skills) · [Projects](#projects) · [Currently](#currently) · [Activity](#activity) · [Contact](#contact)
 
 </div>
 
@@ -47,7 +47,7 @@ I'm also learning Rust, Go, and Laravel. Outside of web and IoT, I tinker with A
   </tr>
 </table>
 
-## Tech Stack
+## Skills
 
 **Web**
 
