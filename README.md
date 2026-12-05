@@ -97,15 +97,15 @@ I'm also learning Rust, Go, and Laravel. Outside of web and IoT, I tinker with A
 ## Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xx1ndr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=xx1ndr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&include_all_commits=true" alt="GitHub stats" height="165" />
   <img src="https://streak-stats.demolab.com?user=xx1ndr&theme=tokyonight&hide_border=true&background=00000000&border_radius=8" alt="GitHub streak" height="165" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xx1ndr&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=xx1ndr&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top languages" height="165" />
 </div>
 
-<!-- Jika kartu 503 (rate limit), ganti domain ke: github-readme-stats-sigma-five.vercel.app -->
+<!-- Jika kartu stats tidak muncul, domain publik github-readme-stats sering kena rate limit. Ganti ke mirror lain yang aktif. -->
 
 ## Music
 
